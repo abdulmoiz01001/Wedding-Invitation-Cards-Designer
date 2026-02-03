@@ -162,9 +162,9 @@ export const templates = [
   {
     id: 4,
     name: "Classic Minimalist",
-    backgroundImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800",
+    backgroundImage: "https://www.freepik.com/free-photos-vectors/wedding-card-background",
     backgroundColor: "bg-gray-50",
-    thumbnail: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400",
+    thumbnail: "https://www.freepik.com/free-photos-vectors/wedding-card-background",
     categorie: "wedding",
     term: "trending",
     orientation: "portrait",
