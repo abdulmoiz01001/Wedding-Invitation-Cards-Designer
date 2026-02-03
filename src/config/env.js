@@ -30,7 +30,7 @@ export const config = {
   app: {
     name: import.meta.env.VITE_APP_NAME || 'Wedding Card Designer',
     url: import.meta.env.VITE_APP_URL || 'https://wedding-card-designer.vercel.app',
-    supportEmail: import.meta.env.VITE_SUPPORT_EMAIL || 'support@wedding-card-designer.com',
+    supportEmail: import.meta.env.VITE_SUPPORT_EMAIL || 'memonh760@gmail.com',
     version: import.meta.env.VITE_BUILD_VERSION || '1.0.0',
     buildDate: import.meta.env.VITE_BUILD_DATE || new Date().toISOString(),
   },

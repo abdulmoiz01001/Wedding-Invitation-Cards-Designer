@@ -45,8 +45,8 @@ const Contact = () => {
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">Email Us</h3>
               <p className="text-gray-600 mb-2">Our team is here to help</p>
-              <a href="mailto:support@weddingcards.com" className="text-violet-600 hover:underline">
-                support@weddingcards.com
+              <a href="mailto:memonh760@gmail.com" className="text-violet-600 hover:underline">
+                memonh760@gmail.com
               </a>
             </div>
 
