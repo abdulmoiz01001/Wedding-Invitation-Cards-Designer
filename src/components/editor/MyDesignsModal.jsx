@@ -34,12 +34,14 @@ export const MyDesignsModal = ({
   };
 
   const handleDeleteDesign = (designId) => {
-    if (window.confirm("Are you sure you want to delete this design?")) {
+    if (window.confirm("Are you sure you want to delete this design permanently?")) {
       try {
         designStorage.deleteDesign(designId);
-        loadDesigns();
+        // Immediately update the local state to reflect the deletion
+        setDesigns(prevDesigns => prevDesigns.filter(d => d.id !== designId));
       } catch (error) {
         console.error("Error deleting design:", error);
+        alert("Failed to delete design. Please try again.");
       }
     }
   };

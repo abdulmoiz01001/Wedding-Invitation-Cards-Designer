@@ -72,7 +72,15 @@ export const designStorage = {
     try {
       const designs = designStorage.getAllDesigns();
       const filtered = designs.filter((d) => d.id !== designId);
+      
+      // Verify the design was actually removed
+      if (designs.length === filtered.length) {
+        console.warn(`Design with ID ${designId} not found`);
+        return false;
+      }
+      
       localStorage.setItem(DESIGNS_KEY, JSON.stringify(filtered));
+      console.log(`Design ${designId} deleted successfully. Remaining designs:`, filtered.length);
       return true;
     } catch (error) {
       console.error("Error deleting design:", error);
