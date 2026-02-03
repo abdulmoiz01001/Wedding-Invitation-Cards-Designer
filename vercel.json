@@ -5,6 +5,7 @@
         "destination": "/"
       }
     ],
+    "buildCommand": "npm run build",
     "headers": [
       {
         "source": "/(.*)",
